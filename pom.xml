@@ -32,7 +32,7 @@
         <maven.deploy.skip>true</maven.deploy.skip>
         <maven.install.skip>false</maven.install.skip>
 
-        <kafka.version>3.9.1</kafka.version>
+        <kafka.version>4.4.0</kafka.version>
         <confluent.version>7.9.0</confluent.version>
         <avro.version>1.11.4</avro.version>
         <junit.version>5.11.4</junit.version>

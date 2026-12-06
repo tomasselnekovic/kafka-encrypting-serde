@@ -62,7 +62,7 @@
           Requires kafka-clients 2.1+ and, for the Connect converter, Connect 2.4+.
           CI tests other versions with -Dkafka.version=...
         -->
-        <kafka.version>3.9.1</kafka.version>
+        <kafka.version>4.4.0</kafka.version>
         <junit.version>5.11.4</junit.version>
         <assertj.version>3.26.3</assertj.version>
     </properties>
