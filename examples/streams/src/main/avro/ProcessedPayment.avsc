@@ -1,0 +1,16 @@
+{
+  "type": "record",
+  "name": "ProcessedPayment",
+  "namespace": "org.apache.kafka.connect.converters.payloadcrypto.examples.avro",
+  "doc": "Result of processing a Payment: fee and status added, IBAN reduced to its last four characters.",
+  "fields": [
+    {"name": "id", "type": "string"},
+    {"name": "holder", "type": "string"},
+    {"name": "ibanLast4", "type": "string"},
+    {"name": "amountCents", "type": "long"},
+    {"name": "currency", "type": "string", "default": "CHF"},
+    {"name": "feeCents", "type": "long"},
+    {"name": "status", "type": "string", "doc": "APPROVED or REVIEW"},
+    {"name": "processedAt", "type": "long", "doc": "epoch milliseconds"}
+  ]
+}

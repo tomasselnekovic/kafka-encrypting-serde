@@ -1,0 +1,17 @@
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.flattened-pom.xml
+
+# Real keys and credentials never go into git. The only key in the repository is the public
+# demo key of the examples.
+*.keys
+!examples/producer-consumer/keys/demo.keys
+*.env
+secrets.properties
+*.pem
+*.crt
+*.p12
+*.jks
