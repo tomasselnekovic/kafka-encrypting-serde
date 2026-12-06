@@ -1,0 +1,6 @@
+# DEMO KEY - PUBLIC, FOR LOCAL TESTING ONLY. Never use it for real data.
+# Format: one "keyId:BASE64(32 random bytes)" per line.
+# Generate your own:
+#   java -cp core/target/kafka-encrypting-serde-<version>.jar \
+#        io.github.kafkacryptingserde.tools.GenerateKey my-key-2026-11
+demo-2026-11:3cX+uNknAoo9ogHiRD+f3lbAOSkODKWOFBTw2ZPfeWo=

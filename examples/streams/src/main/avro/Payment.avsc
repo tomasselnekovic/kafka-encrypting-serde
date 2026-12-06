@@ -1,0 +1,13 @@
+{
+  "type": "record",
+  "name": "Payment",
+  "namespace": "io.github.kafkacryptingserde.examples.avro",
+  "doc": "Example payload that contains data the platform must not be able to read.",
+  "fields": [
+    {"name": "id", "type": "string"},
+    {"name": "iban", "type": "string"},
+    {"name": "holder", "type": "string"},
+    {"name": "amountCents", "type": "long"},
+    {"name": "currency", "type": "string", "default": "CHF"}
+  ]
+}
