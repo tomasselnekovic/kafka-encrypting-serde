@@ -34,7 +34,7 @@
 
         <kafka.version>3.9.1</kafka.version>
         <confluent.version>7.9.0</confluent.version>
-        <avro.version>1.11.4</avro.version>
+        <avro.version>1.12.2</avro.version>
         <junit.version>5.11.4</junit.version>
         <assertj.version>3.26.3</assertj.version>
         <testcontainers.version>1.21.4</testcontainers.version>
